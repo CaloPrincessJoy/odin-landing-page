@@ -117,3 +117,20 @@ ul{
   width: 150px;
   text-align: center;
 }
+
+#quote{
+  padding: 5rem 15rem;
+  gap: 20px;
+  background-color: #E5E7EB;
+}
+
+#quote h1{
+  font-size: 36px;
+  font-weight: 300;
+  color: #1F2937;
+}
+
+#quote p{
+  text-align: right;
+}
+
