@@ -5,7 +5,7 @@
   font-family: 'Roboto', Arial, Helvetica, sans-serif;
 }
 
-#header, #hero{
+#header, #hero, #footer{
   background-color: #1F2937;
 }
 
@@ -94,6 +94,9 @@ ul{
   display: flex;
   justify-content: center;
   margin: 1rem;
+  font-size: 36px;
+  color: #1F2937;
+  font-weight: 900;
 }
 
 .abt-content{
@@ -112,7 +115,6 @@ ul{
   margin-bottom: 10px;
 }
 
-
 .abt-content p{
   width: 150px;
   text-align: center;
@@ -120,7 +122,6 @@ ul{
 
 #quote{
   padding: 5rem 15rem;
-  gap: 20px;
   background-color: #E5E7EB;
 }
 
@@ -134,3 +135,39 @@ ul{
   text-align: right;
 }
 
+#call-to-action{
+  padding: 100px 170px;
+}
+
+.cta-bg {
+  display: flex;
+  justify-content: center;
+  gap: 20rem;
+  padding: 3rem 4rem;
+  background-color: #3882F6;
+}
+
+#call-to-action h4{
+  color: #F9FAF8;
+  font-size: larger;
+  font-weight: 500;
+}
+
+#call-to-action p{
+  font-size: medium;
+  color: #dedfe2;
+}
+
+#call-to-action button{
+  padding: 10px 70px;
+  background-color: #3882F6;
+  border-style: solid;
+  border-color: #dedfe2;
+  color: #F9FAF8;
+}
+
+#footer{
+  text-align: center;
+  padding: 2rem;
+  color: #F9FAF8;
+}
